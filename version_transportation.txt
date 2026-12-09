@@ -1,0 +1,4 @@
+version=3.88
+download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Transportation.exe
+sha256=a275c7922cd3ec8a761284308d8f68bb7a0e05286c5e554675267bdab8905678
+notes=모든 메뉴 1열 세로 배열 적용\n기본 글씨 크기 200% 변경 및 환경설정 150%/200%(기본)/250% 지원\n도움말 하단 버전 표시(V3.88) 및 GitHub 자동 업데이트 기능 추가
