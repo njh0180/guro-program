@@ -1,0 +1,83 @@
+TV 생방송	KBS 1 TV 생방송	https://stream.sillib.org:443/KBS1/myStream/playlist.m3u8	hls
+TV 생방송	KBS 2 TV 생방송	https://stream.sillib.org:443/KBS2/myStream/playlist.m3u8	hls
+TV 생방송	SBS TV 생방송	https://stream.sillib.org:443/SBS/myStream/playlist.m3u8	hls
+TV 생방송	MBC TV 생방송	https://stream.sillib.org:443/MBC/myStream/playlist.m3u8	hls
+TV 생방송	EBS 1 생방송	https://stream.sillib.org:443/EBS1/myStream/playlist.m3u8	hls
+TV 생방송	EBS 2 생방송	https://www.ebs.co.kr/onair?channelCodeString=tv2	web
+TV 생방송	EBS English	https://www.ebs.co.kr/onair?channelCodeString=ebse	web
+TV 생방송	JTBC 생방송	https://stream.sillib.org:443/JTBC/myStream/playlist.m3u8	hls
+TV 생방송	MBN 생방송	https://stream.sillib.org:443/MBN/myStream/playlist.m3u8	hls
+TV 생방송	YTN 생방송	https://stream.sillib.org:443/YTN/myStream/playlist.m3u8	hls
+TV 생방송	채널 A 생방송	https://stream.sillib.org:443/CH-A/myStream/playlist.m3u8	hls
+TV 생방송	tvN 생방송	https://stream.sillib.org:443/tvN/myStream/playlist.m3u8	hls
+TV 생방송	TV 조선 생방송	https://stream.sillib.org:443/TV-TVC/myStream/playlist.m3u8	hls
+TV 생방송	한국경제 TV 생방송	https://stream.sillib.org:443/TV-KET/myStream/playlist.m3u8	hls
+TV 생방송	CTS 기독교 TV 생방송	https://stream.sillib.org:443/TV-CTS/myStream/playlist.m3u8	hls
+TV 생방송	CBS TV	https://cbs-live.cbs.co.kr/cbs-live/_definst_/cbs-live.stream/playlist.m3u8	hls
+TV 생방송	GOOD TV	https://stream.goodtv.co.kr:8081/live/goodtv/playlist.m3u8	hls
+TV 생방송	CGN TV	https://dsk1q8myiu3r0.cloudfront.net/out/v1/1e2bf6fbb462491e9f24739c4e0aa28e/index.m3u8	hls
+TV 생방송	BTN 불교TV	https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8	hls
+TV 생방송	원음방송	https://live.wbstv2.kr/live/ffcbco.m3u8	hls
+TV 생방송	가톨릭평화방송 TV	https://apis.cpbc.co.kr/play-api/2.0/onair/channel/tv?jwt-token=&ssl=Y	hls	http://onair1.cpbc.co.kr:1935/tv/smil:live.smil/playlist.m3u8
+TV 생방송	KBS N 스포츠 생방송	https://stream.sillib.org:443/Sports-2/myStream/playlist.m3u8	hls
+TV 생방송	SBS 스포츠 생방송	https://stream.sillib.org:443/Sports-3/myStream/playlist.m3u8	hls
+TV 생방송	MBC 스포츠 생방송	https://stream.sillib.org:443/Sports-1/myStream/playlist.m3u8	hls
+TV 생방송	SPOTV 1 생방송	https://stream.sillib.org:443/Sports-4/myStream/playlist.m3u8	hls
+TV 생방송	SPOTV 2 생방송	https://stream.sillib.org:443/Sports-5/myStream/playlist.m3u8	hls
+라디오 생방송	KBS 1 라디오	https://stream.sillib.org:443/Radio-KBS-1FM/myStream/playlist.m3u8	hls
+라디오 생방송	KBS Happy FM	https://stream.sillib.org:443/Radio-KBS-HFM/myStream/playlist.m3u8	hls
+라디오 생방송	KBS 3 라디오	https://stream.sillib.org:443/Radio-KBS-3FM/myStream/playlist.m3u8	hls
+라디오 생방송	KBS Classic FM	https://stream.sillib.org:443/Radio-KBS-CSFM/myStream/playlist.m3u8	hls
+라디오 생방송	KBS Cool FM	https://stream.sillib.org:443/Radio-KBS-CFM/myStream/playlist.m3u8	hls
+라디오 생방송	SBS Power FM	https://stream.sillib.org:443/Radio-SBS-PFM/myStream/playlist.m3u8	hls
+라디오 생방송	SBS Love FM	https://stream.sillib.org:443/Radio-SBS-LFM/myStream/playlist.m3u8	hls
+라디오 생방송	MBC 표준 FM	https://stream.sillib.org:443/Radio-MBC-PFM/myStream/playlist.m3u8	hls
+라디오 생방송	MBC FM4U	https://stream.sillib.org:443/Radio-MBC-F4U/myStream/playlist.m3u8	hls
+라디오 생방송	EBS FM	https://stream.sillib.org:443/Radio-EBS-FM/myStream/playlist.m3u8	hls
+라디오 생방송	CBS JOY4U	https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8	hls
+라디오 생방송	CBS 표준 FM	https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8	hls
+라디오 생방송	CBS 음악 FM	https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8	hls
+라디오 생방송	극동방송 (FEBC)	https://stream.sillib.org:443/Radio-FEBC-FM/myStream/playlist.m3u8	hls
+라디오 생방송	불교방송 라디오	https://bbslive.clouducs.com/bbsradio-mlive/radio.stream/playlist.m3u8	hls
+라디오 생방송	원음방송 라디오	https://wbsradio.kr/wbs-seoul	audio
+라디오 생방송	가톨릭평화방송 라디오	https://apis.cpbc.co.kr/play-api/2.0/onair/channel/radio?jwt-token=&ssl=Y	hls
+라디오 생방송	국악방송 라디오	https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8	hls
+외국 방송	미국 - NPR News	https://npr-ice.streamguys1.com/live.mp3	audio
+외국 방송	미국 - CNN	https://tunein.cdnstream1.com/2868_96.mp3	audio
+외국 방송	영국 - BBC World Service	https://stream.live.vc.bbcmedia.co.uk/bbc_world_service	audio
+외국 방송	일본 - NHK World Radio Japan	https://masterpl.hls.nhkworld.jp/hls/r1/live/master.m3u8	hls
+외국 방송	중국 - CRI News Radio	https://sk.cri.cn/905.m3u8	hls
+외국 방송	프랑스 - France Inter	https://icecast.radiofrance.fr/franceinter-midfi.mp3	audio
+외국 방송	독일 - Deutschlandfunk	https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3	audio
+외국 방송	러시아 - Radio Mayak	https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps	audio
+외국 방송	캐나다 - CBC Radio One	https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8	hls
+외국 방송	호주 - ABC News Radio	https://abc.streamguys1.com/live/newsradio/icecast.audio	audio
+외국 방송	스페인 - LOS40	https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40AAC.aac	audio
+외국 방송	이탈리아 - RAI Radio 1	https://icestreaming.rai.it/1.mp3	audio
+외국 방송	스위스 - SRF 1	https://stream.srg-ssr.ch/m/drs1/mp3_128	audio
+외국 방송	네덜란드 - NPO Radio 1	https://icecast.omroep.nl/radio1-bb-mp3	audio
+외국 방송	오스트리아 - ORF OE1	https://orf-live.ors-shoutcast.at/oe1-q2a	audio
+외국 방송	대만 - RTI Radio Taiwan	https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8	hls
+외국 방송	브라질 - Radio MPB Brazil	http://servidor28.brlogic.com:8032/live	audio
+실시간 음악듣기	커피 마시며 듣기 좋은 음악	https://youtube.com/watch?v=86gToHFkbiU|https://youtube.com/watch?v=FMoKFfubdSc|https://youtube.com/watch?v=ZfHmFmanFE8|https://youtube.com/watch?v=fJ1ai9OzXEM|https://youtube.com/watch?v=a-yaNxtwfhw	youtube
+실시간 음악듣기	클래식	https://stream.srg-ssr.ch/m/rsc_de/mp3_128	audio
+실시간 음악듣기	피아노 독주	https://youtube.com/watch?v=a8Yk_jc1Lvg|https://youtube.com/watch?v=98X0f9gffnU|https://youtube.com/watch?v=ybsKKXDXlJ4|https://youtube.com/watch?v=Hf2MFBz4S_g|https://youtube.com/watch?v=GJtPggFNZQU	youtube
+실시간 음악듣기	편안한 클래식	https://relax.stream.publicradio.org/relax.aac	audio
+실시간 음악듣기	재즈	https://youtube.com/watch?v=mesRhn_OWA8|https://youtube.com/watch?v=WIXGUuISSbs|https://youtube.com/watch?v=XS-YO3ZcMDY|https://youtube.com/watch?v=d-Y6tT5UfYA|https://youtube.com/watch?v=EIiwqMu-g9Q	youtube
+실시간 음악듣기	블루스	https://youtube.com/watch?v=oXT1Llz9lSU|https://youtube.com/watch?v=tS6gr2cWT8U|https://youtube.com/watch?v=kvALZFoksCQ|https://youtube.com/watch?v=V8x_jx1EiVI|https://youtube.com/watch?v=exmrcv-uMaw	youtube
+실시간 음악듣기	팝송	https://stream.srg-ssr.ch/m/rsp/mp3_128	audio
+실시간 음악듣기	컨트리	https://ice1.somafm.com/bootliquor-128-mp3	audio
+실시간 음악듣기	알앤비 소울	https://ice1.somafm.com/7soul-128-mp3	audio
+실시간 음악듣기	록 음악	https://stream.radioparadise.com/rock-320	audio
+실시간 음악듣기	영화 음악	https://strm112.1.fm/moviesoundtracks_mobile_mp3	audio
+실시간 음악듣기	K-POP	https://listen.moe/kpop/fallback	audio
+실시간 음악듣기	K-POP Ballad	https://s67.radiolize.com/radio/8130/radio.mp3	audio
+실시간 음악듣기	J-POP	https://listen.moe/fallback	audio
+실시간 음악듣기	기독교 음악	https://streams.abidingradio.com/sacred	audio
+실시간 음악듣기	CCM 연주 음악	https://streams.abidingradio.com:7800/1	audio
+외국 무전 듣기	미국 샌프란시스코 경찰·소방 공공안전 무전	https://ice1.somafm.com/scanner-128-mp3	audio	https://ice4.somafm.com/scanner-128-mp3
+외국 무전 듣기	미국 텍사스 오스틴 경찰 무전	http://audio1.radioreference.com/907330774	audio
+외국 무전 듣기	호주 퍼스 소방·구조대 무전	https://stream.warsug.info/WARSUG	audio
+외국 무전 듣기	미국 캘리포니아 산마테오 소방 출동 무전	https://cast1.sql2.smrn.com/7401/	audio
+외국 무전 듣기	미국 플로리다 베이 카운티 경찰·소방 무전	http://feeds.baycountyscanner.org:8010/scanner.mp3	audio
+외국 무전 듣기	캐나다 캠룹스 소방·구조 무전	http://icecast0.scanbc.com/kamloops	audio
