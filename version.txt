@@ -1,0 +1,4 @@
+version=3.04
+download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
+sha256=507cc296c14ebbe4ddf9a4832dd7c47f7c65d3263a24fd95aab04fe5ff9feb46
+notes=모든 메뉴 1열 세로 배열 적용\n기본 글씨 크기 200% 변경 및 환경설정 150%/200%(기본)/250% 지원\n도움말 하단 버전 표시(v 3.04) 및 GitHub 업데이트 오류 안내 개선
