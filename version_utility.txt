@@ -1,0 +1,4 @@
+version=3.02
+download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
+sha256=fd1b32d6ac5269be8fdc029e63a54de05159492c93be9e7117ca61051727652b
+notes=모든 메뉴 1열 세로 배열 적용\n기본 글씨 크기 200% 변경 및 환경설정 150%/200%(기본)/250% 지원\n도움말 하단 버전 표시(V3.02) 및 GitHub 자동 업데이트 기능 추가\n10. 윈도우 편의 설정 전체 선택 및 9개 편의 기능 추가
