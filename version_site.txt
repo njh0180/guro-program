@@ -1,4 +1,4 @@
-version=2.87
+version=2.96
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=2763b357da83fe5ff9f50ae1dd57729dd187a513745c2f4f37cb5625b74ea6c3
-notes=모든 메뉴 1열 세로 배열 적용\n기본 글씨 크기 200% 변경 및 환경설정 150%/200%(기본)/250% 지원\n도움말 하단 버전 표시(V2.87) 및 GitHub 자동 업데이트 기능 추가
+sha256=e20824b53ab325ff30490371cfc11a15414afe3d7a0e399453d76b33f268114e
+notes=환경설정의 단축키 전체 삭제 항목을 체크박스에서 버튼으로 변경했습니다.\n버튼을 누르면 정말 삭제할지 묻는 예/아니요 확인 창이 표시됩니다.
