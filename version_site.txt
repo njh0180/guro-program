@@ -1,4 +1,5 @@
-version=2.96
+version=2.97
+date=2026.12.16
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=e20824b53ab325ff30490371cfc11a15414afe3d7a0e399453d76b33f268114e
-notes=환경설정의 단축키 전체 삭제 항목을 체크박스에서 버튼으로 변경했습니다.\n버튼을 누르면 정말 삭제할지 묻는 예/아니요 확인 창이 표시됩니다.
+sha256=993c92ed1c078193dd884c5b719b8a2d32765f03a898e70c325586b6876db0d9
+notes=시작 안내창 1gurogu.mp3·다음부터 보지 않기 시 mein start.wav 재생, 환경설정 업데이트 하기 체크박스, 업데이트 안내창 날짜 표시·예/아니요 및 진행 안내 개선, 하단 네이버 블로그·카카오톡 체널 버튼 추가
