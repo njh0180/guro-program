@@ -1,4 +1,4 @@
-version=3.02
+version=3.13
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=fd1b32d6ac5269be8fdc029e63a54de05159492c93be9e7117ca61051727652b
-notes=모든 메뉴 1열 세로 배열 적용\n기본 글씨 크기 200% 변경 및 환경설정 150%/200%(기본)/250% 지원\n도움말 하단 버전 표시(V3.02) 및 GitHub 자동 업데이트 기능 추가\n10. 윈도우 편의 설정 전체 선택 및 9개 편의 기능 추가
+sha256=be447d091be301e883446f83d6715be1d96be4de9d992c0f0a5d36fdaf62b97a
+notes=환경설정의 단축키 전체 삭제 항목을 체크박스에서 버튼으로 변경했습니다.\n버튼을 누르면 정말 삭제할지 묻는 예/아니요 확인 창이 표시됩니다.
