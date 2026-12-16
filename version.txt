@@ -1,4 +1,4 @@
-version=3.04
+version=3.13
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=507cc296c14ebbe4ddf9a4832dd7c47f7c65d3263a24fd95aab04fe5ff9feb46
-notes=모든 메뉴 1열 세로 배열 적용\n기본 글씨 크기 200% 변경 및 환경설정 150%/200%(기본)/250% 지원\n도움말 하단 버전 표시(v 3.04) 및 GitHub 업데이트 오류 안내 개선
+sha256=f2aff0595b6ed4754d1a03bae23660ce1e64d8a2718b0f00019f995c0e342c72
+notes=환경설정의 단축키 전체 삭제 항목을 체크박스에서 버튼으로 변경했습니다.\n버튼을 누르면 정말 삭제할지 묻는 예/아니요 확인 창이 표시됩니다.
