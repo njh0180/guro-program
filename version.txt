@@ -1,5 +1,4 @@
-version=3.14
-date=2026.12.16
+version=3.13
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=ec66f29ff0441706d7a389a2b1e85a6b4b7f43a0a64aac20d21e393d142e0c44
-notes=시작 안내창 1gurogu.mp3·다음부터 보지 않기 시 mein start.wav 재생, 환경설정 업데이트 하기 체크박스, 업데이트 안내창 날짜 표시·예/아니요 및 진행 안내 개선, 하단 네이버 블로그·카카오톡 체널 버튼 추가
+sha256=f2aff0595b6ed4754d1a03bae23660ce1e64d8a2718b0f00019f995c0e342c72
+notes=환경설정의 단축키 전체 삭제 항목을 체크박스에서 버튼으로 변경했습니다.\n버튼을 누르면 정말 삭제할지 묻는 예/아니요 확인 창이 표시됩니다.
