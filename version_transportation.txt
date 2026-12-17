@@ -1,4 +1,5 @@
-version=4.13
+version=4.14
+date=2026.12.17
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Transportation.exe
-sha256=2e8aa97539f6daef7ec259064b287bef3b2490a93e88342313ddb070f76f40a0
-notes=역 상세 화면 진입 시 역이름과 연락처 복사 버튼에 첫 포커스가 가도록 개선했습니다.\n시간표 조회 월·일 입력칸에서 숫자를 입력하면 기존 기본 숫자가 자동으로 지워지도록 수정했습니다.\n역 화장실 정보에서 연달아 같은 내용의 중복 항목이 있을 때 긴 문장을 제거하고 짧은 문장만 남겼습니다.
+sha256=43d93a53a6eceeb0a818c4c614ef1f67856498c2cbede0f0c9b2e58e144229fa
+notes=환경설정의 자동 업데이트 하기 항목을 업데이트 하기로 변경하고 신규 업데이트 안내·진행 창을 적용했습니다.
