@@ -1,5 +1,5 @@
-version=3.14
-date=2026.12.16
+version=3.16
+date=2026.12.17
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=5436d9c8ec7338972606807b738bebf604417382ac8e014a9366c48287869488
-notes=시작 안내창 1gurogu.mp3·다음부터 보지 않기 시 mein start.wav 재생, 환경설정 업데이트 하기 체크박스, 업데이트 안내창 날짜 표시·예/아니요 및 진행 안내 개선, 하단 네이버 블로그·카카오톡 체널 버튼 추가
+sha256=9ec91c98be8bbc9594d4685b37edb426fa3ff69309d236f4928738f716701c98
+notes=영상 파일 MP3 변환의 찾아보기 위쪽에 파일·폴더 체크박스를 추가했습니다.\n파일 선택 시 폴더를 열어 아래 파일 목록에서 파일을 선택하고, 폴더 선택 시 폴더 트리에서 Enter로 선택한 뒤 아래쪽 하위 폴더도 추가를 체크하면 하위 폴더의 영상까지 모두 MP3로 변환합니다.
