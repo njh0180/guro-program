@@ -1,4 +1,5 @@
-version=2.96
+version=2.97
+date=2026.12.17
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=e20824b53ab325ff30490371cfc11a15414afe3d7a0e399453d76b33f268114e
-notes=환경설정의 단축키 전체 삭제 항목을 체크박스에서 버튼으로 변경했습니다.\n버튼을 누르면 정말 삭제할지 묻는 예/아니요 확인 창이 표시됩니다.
+sha256=07cc5234f698ec5431fd0ba60df9aab05268e1c8f15913eddd1d18eeff447c44
+notes=환경설정의 자동 업데이트 하기 항목을 업데이트 하기로 변경하고 신규 업데이트 안내·진행 창을 적용했습니다.
