@@ -1,4 +1,4 @@
-version=2.13
+version=2.16
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/agy%20v2.1.exe
-sha256=3e7ede3339b8bd3a5b9905661b893e32d81f5f2ee67d26b0cfff7fab12d174bc
-notes=프로그램 실행 시 및 주기적으로 GitHub에서 새 버전을 확인해 자동으로 업데이트하고 재실행하는 기능을 추가했습니다.\n환경설정(Alt+E)에 업데이트 확인(Alt+K) 버튼을 추가했습니다.
+sha256=ba026cb47062f3620a1a96932855451529496734ba6e5c94ba9de835ccd4f2c9
+notes=여러 단계가 이어지는 긴 작업에서 최종 완료 안내 대신 처음 중간 안내만 표시되던 오류를 수정했습니다.\n작업 단계가 바뀔 때 이전 알림 내용과 음성을 지우고 새 단계 알림을 출력하도록 개선했습니다.\n응답 완료 직후 진행 상태 알림이 최종 결과를 덮어쓰지 않도록 안정화했습니다.
