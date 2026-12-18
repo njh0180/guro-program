@@ -1,5 +1,5 @@
-version=2.97
-date=2026.12.17
+version=2.99
+date=2026.12.18
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=07cc5234f698ec5431fd0ba60df9aab05268e1c8f15913eddd1d18eeff447c44
-notes=환경설정의 자동 업데이트 하기 항목을 업데이트 하기로 변경하고 신규 업데이트 안내·진행 창을 적용했습니다.
+sha256=ce5b037f74a4ed15a98f89937e54dd3c0be1300fd02a5d6bfab30806b8bd6689
+notes=앱 종료 효과음을 s ending.wav로 변경했습니다.\n앱 상단에 fast.com 기반 인터넷 속도 표시 및 다시 측정 버튼을 추가했습니다.
