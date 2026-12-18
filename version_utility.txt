@@ -1,5 +1,5 @@
-version=3.17
-date=2026.12.17
+version=3.19
+date=2026.12.18
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=cc7ae60aa7e71bbe8c8036ce3f4b09d637404af100a5b3835530381dd22953ba
-notes=프로그램 업데이트 안내·진행 창 실행 안정화 및 도움말 버전 표기를 수정했습니다.
+sha256=d0edd3c6222cf2bb7c4a8b296952b922a6a3b83ad9cb8aba19bc04991b22e8c2
+notes=앱 종료 효과음을 s ending.wav로 변경했습니다.\n앱 상단에 fast.com 기반 인터넷 속도 표시 및 다시 측정 버튼을 추가했습니다.
