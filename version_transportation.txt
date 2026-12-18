@@ -1,5 +1,5 @@
-version=4.14
-date=2026.12.17
+version=4.16
+date=2026.12.18
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Transportation.exe
-sha256=43d93a53a6eceeb0a818c4c614ef1f67856498c2cbede0f0c9b2e58e144229fa
-notes=환경설정의 자동 업데이트 하기 항목을 업데이트 하기로 변경하고 신규 업데이트 안내·진행 창을 적용했습니다.
+sha256=f85173f067a990831d99cabad40b0815de92ed2ab6d7e2ec25d143248c1bca2e
+notes=앱 종료 효과음을 s ending.wav로 변경했습니다.\n앱 상단에 fast.com 기반 인터넷 속도 표시 및 다시 측정 버튼을 추가했습니다.
