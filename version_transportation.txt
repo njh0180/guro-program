@@ -1,5 +1,5 @@
-version=4.16
-date=2026.12.18
+version=4.18
+date=2026.12.19
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Transportation.exe
-sha256=f85173f067a990831d99cabad40b0815de92ed2ab6d7e2ec25d143248c1bca2e
-notes=앱 종료 효과음을 s ending.wav로 변경했습니다.\n앱 상단에 fast.com 기반 인터넷 속도 표시 및 다시 측정 버튼을 추가했습니다.
+sha256=a580c12d0dacbd68c385c7943a697356073619d0c1ae45ccf2e58f2d518eb696
+notes=내장 오디오 파일의 AI 생성 메타데이터를 제거했습니다.\n제작자(Nassem) 영문 표기를 추가했습니다.
