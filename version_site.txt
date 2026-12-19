@@ -1,5 +1,5 @@
-version=3.01
+version=3.02
 date=2026.12.19
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=e9d82c5a484f721a9eafdde90b9bf7adb67f5f0ffa9b293ae3a3f23e2046e0ec
-notes=내장 오디오 파일의 AI 생성 메타데이터를 제거했습니다.\n제작자(Nassem) 영문 표기를 추가했습니다.
+sha256=9dfa809375a7287269c3c5b226442e4d0061f88c00c4555cd35884910c990fec
+notes=공통 이동 키(Home/End)가 도움말대로 현재 줄의 처음과 끝으로 동작하도록 수정했습니다.
