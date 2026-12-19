@@ -1,5 +1,5 @@
-version=3.19
-date=2026.12.18
+version=3.21
+date=2026.12.19
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=d0edd3c6222cf2bb7c4a8b296952b922a6a3b83ad9cb8aba19bc04991b22e8c2
-notes=앱 종료 효과음을 s ending.wav로 변경했습니다.\n앱 상단에 fast.com 기반 인터넷 속도 표시 및 다시 측정 버튼을 추가했습니다.
+sha256=d9554fd6b8d48c57abaaba47b302ed45bb06e74f699d4dd99377e458a4d144f4
+notes=내장 오디오 파일의 AI 생성 메타데이터를 제거했습니다.\n제작자(Nassem) 영문 표기를 추가했습니다.
