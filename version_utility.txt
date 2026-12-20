@@ -1,5 +1,5 @@
-version=3.22
-date=2026.12.19
+version=3.24
+date=2026.12.20
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=77615805945bd6831da35a9b6b0c34f0671cf29230eac72bcd02bd1a881498ce
-notes=공통 이동 키(Home/End)가 도움말대로 현재 줄의 처음과 끝으로 동작하도록 수정했습니다.
+sha256=d3f64bfdfae68fa5f119089dd4ad6bab129a0a63493197b6b60897c7b6d98b47
+notes=영상 파일 MP3 변환 상단 파일/폴더 체크박스를 2개로 정리하고 작업 취소 버튼을 추가했으며, 작업 중 닫기·초기화면 이동 시 확인창 무한 반복 오류를 10개 유틸리티 전체에 걸쳐 수정했습니다.
