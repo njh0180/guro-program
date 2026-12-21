@@ -1,5 +1,5 @@
-version=4.21
+version=4.22
 date=2026.12.21
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Transportation.exe
-sha256=0108b5fc56073e2d73bcfdd46d73b8e9ca61d88d78c9d0b1b7daf14bda84a1bc
-notes=교통 정보 웹 화면을 포함한 모든 화면 하단의 창 닫기·초기화면으로 가기 등 종료 버튼을 단일 닫기 버튼으로 통일했습니다.
+sha256=1a44c235c0c335ad30ce7ccf29455dec882f1294dcfe148c37323bed40f992c4
+notes=화면 하단 닫기 버튼 통일 이후 발생하던 SingleWindow.merged 어셈블리 참조 오류를 수정했습니다.
