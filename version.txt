@@ -1,5 +1,5 @@
-version=3.21
+version=3.22
 date=2026.12.21
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=40e3edd058eb9c58713f8522a9a1e16a90f0d0d4448729554dcdc657a00058c8
-notes=모든 화면 하단의 창 닫기·초기화면으로 가기 등 종료 버튼을 단일 닫기 버튼으로 통일했습니다.
+sha256=d8e0f5594a54e361ed39a809ac4aa82ef7b00afa528815bf13d366842cf93e41
+notes=화면 하단 닫기 버튼 통일 이후 발생하던 SingleWindow.merged 어셈블리 참조 오류를 수정했습니다.
