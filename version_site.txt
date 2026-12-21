@@ -1,5 +1,5 @@
-version=3.02
-date=2026.12.19
+version=3.03
+date=2026.12.21
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=9dfa809375a7287269c3c5b226442e4d0061f88c00c4555cd35884910c990fec
-notes=공통 이동 키(Home/End)가 도움말대로 현재 줄의 처음과 끝으로 동작하도록 수정했습니다.
+sha256=c35abcbd035283b11a753c476726158b980c28e82c842b19fc1f8225be84f26d
+notes=모든 화면 하단의 창 닫기·초기화면으로 가기 등 종료 버튼을 단일 닫기 버튼으로 통일했습니다.
