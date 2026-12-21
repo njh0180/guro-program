@@ -1,5 +1,5 @@
-version=3.30
+version=3.31
 date=2026.12.21
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=3a7e97cf7bba6e74870fb000a2162b7cbee8a31a43cdf9c88c3a657a460d6c6d
-notes=우클릭 메뉴의 기존 간단 MP3 변환 항목 자동 정리를 추가하고, 우클릭 MP3 변환 성공 시 원본 영상 휴지통 이동 및 개별 완료 2회·전체 완료 3회 높낮이 비프음 알림을 적용했습니다.
+sha256=beac2218ecd335df14ee0ffcd1d0fa04dd8c5bb6d6cc0962108517ec840c5a88
+notes=화면 하단 닫기 버튼 통일 이후 발생하던 SingleWindow.merged 어셈블리 참조 오류를 수정했습니다.
