@@ -1,5 +1,5 @@
-version=3.20
-date=2026.12.19
+version=3.21
+date=2026.12.21
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=a26b32b4498f4eb887fd367f26112d7b9616f52fe2ad890a5a8636ce969a0183
-notes=공통 이동 키(Home/End)가 도움말대로 현재 줄의 처음과 끝으로 동작하도록 수정했습니다.
+sha256=40e3edd058eb9c58713f8522a9a1e16a90f0d0d4448729554dcdc657a00058c8
+notes=모든 화면 하단의 창 닫기·초기화면으로 가기 등 종료 버튼을 단일 닫기 버튼으로 통일했습니다.
