@@ -1,5 +1,5 @@
-version=3.24
-date=2026.12.20
+version=3.27
+date=2026.12.21
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=d3f64bfdfae68fa5f119089dd4ad6bab129a0a63493197b6b60897c7b6d98b47
-notes=영상 파일 MP3 변환 상단 파일/폴더 체크박스를 2개로 정리하고 작업 취소 버튼을 추가했으며, 작업 중 닫기·초기화면 이동 시 확인창 무한 반복 오류를 10개 유틸리티 전체에 걸쳐 수정했습니다.
+sha256=b44e23a095df37182b5e5bf0ab525cab0f8175adf39df430317aca7e7eca17d6
+notes=영상 파일 MP3 변환 엔진을 전면 업그레이드했습니다. 모든 출력을 128kbps CBR 스테레오 44.1kHz로 고정하고, D 드라이브 SSD 임시/스테이징 파이프라인과 C# MP3 프레임 고속 검증으로 변환 속도를 대폭 높였으며, FFmpeg 9.1 Full·MKVToolNix·VLC 다단계 자동 복구 및 0x00 빈 파일 즉시 판별, 긴 경로 오류 방지, 무응답 타임아웃 감시를 추가했습니다.
