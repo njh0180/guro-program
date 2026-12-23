@@ -1,4 +1,4 @@
-version=2.18
+version=2.19
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/agy%20v2.1.exe
-sha256=4bf885f55ccdb4b0d8a96f1c7507cd3cc1931df9e5ce52316e9a15bb73112bec
-notes=명령 끝이 ?로 끝나는 순수 질문 시 빠른 엔진(기본: Gemini 4 Carbon Low)을 자동 사용하도록 추가하고 환경설정(Alt+Q, Alt+F)에서 켜고 끌 수 있게 개선했습니다.
+sha256=5332eeffcf8c9060eb8534245204e4578e177fd817bd901fddd615a29524b1b9
+notes=명령 전송 첫 단계의 엔진 및 요청 안내 멘트를 "작업 시작했습니다."로 간결하게 변경했습니다.
