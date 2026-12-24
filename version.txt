@@ -1,5 +1,5 @@
-version=3.24
-date=2026.12.24
+version=3.27
+date=2026.12.25
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=db80dc322b9bcd320ee33268da965c7f386d693714491d0a3f342f8ae3956279
-notes=실시간 음악듣기 클래식 3개 채널 순차 재생 및 소리 0% 완전 음소거를 적용했습니다.
+sha256=4a59c472b7042b52946960a23aa9b9183e8a056a408a91f494569a5d353f873c
+notes=실시간 음악듣기 클래식 3개 채널을 웹뷰2 호환 AAC 스트림으로 교체하고, 다중 채널 순차 재생 및 연결 지연 시 자동 예비 주소 전환을 적용했습니다.
