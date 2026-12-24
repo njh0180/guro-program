@@ -60,7 +60,7 @@ TV 생방송	SPOTV 2 생방송	https://stream.sillib.org:443/Sports-5/myStream/p
 외국 방송	대만 - RTI Radio Taiwan	https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8	hls
 외국 방송	브라질 - Radio MPB Brazil	http://servidor28.brlogic.com:8032/live	audio
 실시간 음악듣기	커피 마시며 듣기 좋은 음악	https://youtube.com/watch?v=86gToHFkbiU|https://youtube.com/watch?v=FMoKFfubdSc|https://youtube.com/watch?v=ZfHmFmanFE8|https://youtube.com/watch?v=fJ1ai9OzXEM|https://youtube.com/watch?v=a-yaNxtwfhw	youtube
-실시간 음악듣기	클래식	https://cms.stream.publicradio.org/cms.mp3|https://stream.wqxr.org/wqxr|https://icecast.radiofrance.fr/francemusique-midfi.mp3	audio
+실시간 음악듣기	클래식	https://cms.stream.publicradio.org/cms.aac|https://stream.wqxr.org/wqxr.aac|https://icecast.radiofrance.fr/francemusique-hifi.aac	audio
 실시간 음악듣기	피아노 독주	https://youtube.com/watch?v=a8Yk_jc1Lvg|https://youtube.com/watch?v=98X0f9gffnU|https://youtube.com/watch?v=ybsKKXDXlJ4|https://youtube.com/watch?v=Hf2MFBz4S_g|https://youtube.com/watch?v=GJtPggFNZQU	youtube
 실시간 음악듣기	편안한 클래식	https://relax.stream.publicradio.org/relax.aac	audio
 실시간 음악듣기	재즈	https://youtube.com/watch?v=mesRhn_OWA8|https://youtube.com/watch?v=WIXGUuISSbs|https://youtube.com/watch?v=XS-YO3ZcMDY|https://youtube.com/watch?v=d-Y6tT5UfYA|https://youtube.com/watch?v=EIiwqMu-g9Q	youtube
