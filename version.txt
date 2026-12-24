@@ -1,5 +1,5 @@
 version=3.24
 date=2026.12.24
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=2d430d56fdc724a78aca5eac7d93a899045c29baae85269e21608bcf97587092
+sha256=db80dc322b9bcd320ee33268da965c7f386d693714491d0a3f342f8ae3956279
 notes=실시간 음악듣기 클래식 3개 채널 순차 재생 및 소리 0% 완전 음소거를 적용했습니다.
