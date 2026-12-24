@@ -1,4 +1,4 @@
 version=2.18
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/agy%20v2.1.exe
-sha256=4bf885f55ccdb4b0d8a96f1c7507cd3cc1931df9e5ce52316e9a15bb73112bec
+sha256=6465deaffa81aebac4f46a20b6ed6583002396af91c13730f9add82c2dbcbdce
 notes=명령 끝이 ?로 끝나는 순수 질문 시 빠른 엔진(기본: Gemini 4 Carbon Low)을 자동 사용하도록 추가하고 환경설정(Alt+Q, Alt+F)에서 켜고 끌 수 있게 개선했습니다.
