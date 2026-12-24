@@ -1,5 +1,5 @@
 version=3.04
 date=2026.12.21
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=26336efc0c614a8c378b4c31e2e5180f716b0e729cee29014e645b5c5ea59aae
+sha256=ed519112428ddc442e049c1cf8b366eda1cbe8f86700fedf8ed89c394d5e1727
 notes=화면 하단 닫기 버튼 통일 이후 발생하던 SingleWindow.merged 어셈블리 참조 오류를 수정했습니다.
