@@ -1,5 +1,5 @@
 version=4.22
 date=2026.12.21
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Transportation.exe
-sha256=1a44c235c0c335ad30ce7ccf29455dec882f1294dcfe148c37323bed40f992c4
+sha256=62f32138b56fc10d8766fa61f7603ec71862e5da4c61c3d7e0edaff336f9e5b7
 notes=화면 하단 닫기 버튼 통일 이후 발생하던 SingleWindow.merged 어셈블리 참조 오류를 수정했습니다.
