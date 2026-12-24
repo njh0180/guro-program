@@ -1,5 +1,5 @@
-version=3.22
-date=2026.12.21
+version=3.24
+date=2026.12.24
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=d8e0f5594a54e361ed39a809ac4aa82ef7b00afa528815bf13d366842cf93e41
-notes=화면 하단 닫기 버튼 통일 이후 발생하던 SingleWindow.merged 어셈블리 참조 오류를 수정했습니다.
+sha256=2d430d56fdc724a78aca5eac7d93a899045c29baae85269e21608bcf97587092
+notes=실시간 음악듣기 클래식 3개 채널 순차 재생 및 소리 0% 완전 음소거를 적용했습니다.
