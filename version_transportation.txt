@@ -1,5 +1,5 @@
-version=4.23
+version=4.24
 date=2026.12.25
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Transportation.exe
-sha256=05fd3fdb890a8974cc8f0a2ba0b16ab2db0133d08234d229fe9326f4a1b2e530
-notes=자동 업데이트 시 새 파일과 기존 파일 경로가 바뀌어 업데이트가 무한 반복되고 파일명 끝에 .download가 붙던 문제를 수정했습니다.
+sha256=6afa62c54cbc661190e1ce08a06b1e04841a3d363c01a8410d1bf24a721eb57c
+notes=기존 실행 파일명 또는 업데이트 잔여 파일에 붙어 있던 .download 및 업데이트 표기를 원래 실행 파일명으로 자동 복원·정리하도록 개선했습니다.
