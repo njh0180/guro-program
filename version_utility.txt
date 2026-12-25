@@ -1,5 +1,5 @@
-version=3.32
-date=2026.12.21
+version=3.33
+date=2026.12.25
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=0b054233f6255634b8485b7ffd554c0a7da20f136574d7dba9f26330068ad494
-notes=영상 파일 MP3 변환 출력 음질을 192kbps 스테레오(44.1kHz, 고음질 압축 레벨 3)로 상향하고 고속 검증 규격을 동기화했습니다.
+sha256=073a2c86d9b340fb0b7592573778dd345e2925c4a8861ca1bfe0c93c0cc6f72e
+notes=자동 업데이트 시 새 파일과 기존 파일 경로가 바뀌어 업데이트가 무한 반복되고 파일명 끝에 .download가 붙던 문제를 수정했습니다.
