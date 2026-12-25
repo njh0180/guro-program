@@ -1,5 +1,5 @@
-version=3.05
+version=3.06
 date=2026.12.25
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=0b1b0000742a9b7553c7e81131c0f419dd52825f54699f5a4b86a612212820f2
-notes=자동 업데이트 시 새 파일과 기존 파일 경로가 바뀌어 업데이트가 무한 반복되고 파일명 끝에 .download가 붙던 문제를 수정했습니다.
+sha256=f4b7ba643bb21b31ba792f2b70c9740fea0ff2d0a451f86e0bd6c81c9c8e84ab
+notes=기존 실행 파일명 또는 업데이트 잔여 파일에 붙어 있던 .download 및 업데이트 표기를 원래 실행 파일명으로 자동 복원·정리하도록 개선했습니다.
