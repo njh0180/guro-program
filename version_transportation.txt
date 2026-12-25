@@ -1,5 +1,5 @@
-version=4.22
-date=2026.12.21
+version=4.23
+date=2026.12.25
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Transportation.exe
-sha256=62f32138b56fc10d8766fa61f7603ec71862e5da4c61c3d7e0edaff336f9e5b7
-notes=화면 하단 닫기 버튼 통일 이후 발생하던 SingleWindow.merged 어셈블리 참조 오류를 수정했습니다.
+sha256=05fd3fdb890a8974cc8f0a2ba0b16ab2db0133d08234d229fe9326f4a1b2e530
+notes=자동 업데이트 시 새 파일과 기존 파일 경로가 바뀌어 업데이트가 무한 반복되고 파일명 끝에 .download가 붙던 문제를 수정했습니다.
