@@ -1,5 +1,5 @@
-version=3.04
-date=2026.12.21
+version=3.05
+date=2026.12.25
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=ed519112428ddc442e049c1cf8b366eda1cbe8f86700fedf8ed89c394d5e1727
-notes=화면 하단 닫기 버튼 통일 이후 발생하던 SingleWindow.merged 어셈블리 참조 오류를 수정했습니다.
+sha256=0b1b0000742a9b7553c7e81131c0f419dd52825f54699f5a4b86a612212820f2
+notes=자동 업데이트 시 새 파일과 기존 파일 경로가 바뀌어 업데이트가 무한 반복되고 파일명 끝에 .download가 붙던 문제를 수정했습니다.
