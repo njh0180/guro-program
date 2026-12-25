@@ -1,5 +1,5 @@
-version=3.29
+version=3.31
 date=2026.12.25
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=5de9f91482a89d056090714dfd538cd03876f13e9ff977eea9fdf7b2391d7086
-notes=기존 실행 파일명 또는 업데이트 잔여 파일에 붙어 있던 .download 및 업데이트 표기를 원래 실행 파일명으로 자동 복원·정리하도록 개선했습니다.
+sha256=4a4c248b5ccb97126f84cab460eea7c6df905b63b1821cb4f82005e4dfa64649
+notes=실시간 음악듣기(팝송, 컨트리, 알앤비 소울, 영화 음악, K-POP, 7080 K-Pop, J-POP, CCM 연주 음악) 스트리밍 MP3 재생 불가 문제를 해결하고 각 채널당 다중 재생 URL을 추가했습니다.
