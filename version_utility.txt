@@ -1,5 +1,5 @@
-version=3.33
+version=3.34
 date=2026.12.25
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=073a2c86d9b340fb0b7592573778dd345e2925c4a8861ca1bfe0c93c0cc6f72e
-notes=자동 업데이트 시 새 파일과 기존 파일 경로가 바뀌어 업데이트가 무한 반복되고 파일명 끝에 .download가 붙던 문제를 수정했습니다.
+sha256=175cee84fdb0c19713545e25952196bd5bf5a2cf9489f80adfc364d97bf52ab0
+notes=기존 실행 파일명 또는 업데이트 잔여 파일에 붙어 있던 .download 및 업데이트 표기를 원래 실행 파일명으로 자동 복원·정리하도록 개선했습니다.
