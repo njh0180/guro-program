@@ -1,5 +1,5 @@
-version=3.28
+version=3.29
 date=2026.12.25
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=22fd79ea9e6ea9f35bc218aecedc3208ba3f9c66a8249c72c9c7c84d6586f107
-notes=자동 업데이트 시 새 파일과 기존 파일 경로가 바뀌어 업데이트가 무한 반복되고 파일명 끝에 .download가 붙던 문제를 수정했습니다.
+sha256=5de9f91482a89d056090714dfd538cd03876f13e9ff977eea9fdf7b2391d7086
+notes=기존 실행 파일명 또는 업데이트 잔여 파일에 붙어 있던 .download 및 업데이트 표기를 원래 실행 파일명으로 자동 복원·정리하도록 개선했습니다.
