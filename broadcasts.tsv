@@ -65,17 +65,17 @@ TV 생방송	SPOTV 2 생방송	https://stream.sillib.org:443/Sports-5/myStream/p
 실시간 음악듣기	편안한 클래식	https://relax.stream.publicradio.org/relax.aac	audio
 실시간 음악듣기	재즈	https://youtube.com/watch?v=mesRhn_OWA8|https://youtube.com/watch?v=WIXGUuISSbs|https://youtube.com/watch?v=XS-YO3ZcMDY|https://youtube.com/watch?v=d-Y6tT5UfYA|https://youtube.com/watch?v=EIiwqMu-g9Q	youtube
 실시간 음악듣기	블루스	https://youtube.com/watch?v=oXT1Llz9lSU|https://youtube.com/watch?v=tS6gr2cWT8U|https://youtube.com/watch?v=kvALZFoksCQ|https://youtube.com/watch?v=V8x_jx1EiVI|https://youtube.com/watch?v=exmrcv-uMaw	youtube
-실시간 음악듣기	팝송	https://stream.srg-ssr.ch/m/rsp/mp3_128	audio
-실시간 음악듣기	컨트리	https://ice1.somafm.com/bootliquor-128-mp3	audio
-실시간 음악듣기	알앤비 소울	https://ice1.somafm.com/7soul-128-mp3	audio
+실시간 음악듣기	팝송	https://stream.srg-ssr.ch/m/rsp/aacp_96|https://media-ssl.musicradio.com/CapitalUK|https://media-ssl.musicradio.com/HeartLondon|https://ice1.somafm.com/indiepop-128-aac	audio
+실시간 음악듣기	컨트리	https://ice1.somafm.com/bootliquor-128-aac|https://ais-sa8.cdnstream1.com/3668_96.aac|https://ais-sa8.cdnstream1.com/3666_96.aac|https://live.onic.ie/stream-country	audio
+실시간 음악듣기	알앤비 소울	https://ice1.somafm.com/7soul-128-aac|https://stream.radioparadise.com/parasoul-320|https://stream-icy.bauermedia.pt/smoothsoul.aac|https://stream.nucrooze.com/listen/nucrooze/radio.aac	audio
 실시간 음악듣기	록 음악	https://stream.radioparadise.com/rock-320	audio
-실시간 음악듣기	영화 음악	https://strm112.1.fm/moviesoundtracks_mobile_mp3	audio
-실시간 음악듣기	K-POP	https://listen.moe/kpop/fallback	audio
+실시간 음악듣기	영화 음악	https://icecast.radiofrance.fr/francemusiquelabo-hifi.aac|https://dc.digi.live.kissfm.ro/magic-movies|https://stream.rcs.revma.com/urds0v43ehuvv|https://strm112.1.fm/moviesoundtracks_mobile_mp3	audio
+실시간 음악듣기	K-POP	https://listen.moe/kpop/stream|https://0n-kpop.radionetz.de/0n-kpop.aac|https://lux.radio.tvstitch.com/k-pop-sd|https://kpop.onlyhit.us/play	audio
 실시간 음악듣기	K-POP Ballad	https://s67.radiolize.com/radio/8130/radio.mp3	audio
-실시간 음악듣기	7080 K-Pop	https://pb2.inlive.co.kr/stream.html?port=10130	audio
-실시간 음악듣기	J-POP	https://listen.moe/fallback	audio
+실시간 음악듣기	7080 K-Pop	https://pb2.inlive.co.kr/stream.html?port=10130|https://pb3.inlive.co.kr/stream.html?port=10030|https://live06.inlive.co.kr/stream.html?port=13910|https://pb1.inlive.co.kr/stream.html?port=10050	audio
+실시간 음악듣기	J-POP	https://listen.moe/stream|https://chiafuru.fun/stream/nanahira-releases@128|https://radioamc.com.br/stream/amcplus|https://quincy.torontocast.com:2020/stream	audio
 실시간 음악듣기	기독교 음악	https://streams.abidingradio.com/sacred	audio
-실시간 음악듣기	CCM 연주 음악	https://streams.abidingradio.com:7800/1	audio
+실시간 음악듣기	CCM 연주 음악	https://streams.abidingradio.com/instrumental|https://lighthouseradio.network/proxy/instrumental/stream|https://icecast.walmradio.com:8443/walm2_opus|https://streams.abidingradio.com:7800/1	audio
 외국 무전 듣기	미국 샌프란시스코 경찰·소방 공공안전 무전	https://ice1.somafm.com/scanner-128-mp3	audio	https://ice4.somafm.com/scanner-128-mp3
 외국 무전 듣기	미국 텍사스 오스틴 경찰 무전	http://audio1.radioreference.com/907330774	audio
 외국 무전 듣기	호주 퍼스 소방·구조대 무전	https://stream.warsug.info/WARSUG	audio
