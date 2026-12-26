@@ -1,5 +1,5 @@
-version=3.44
+version=3.45
 date=2026.12.27
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=5ce2996fe924222c9e010078bd830506a75c9e6d9ef98ba597937aabdfa59009
-notes=생방송 중이 아닐 때 저음 알림음 대신 연주음악 플레이리스트(91곡)를 무작위 순번으로 재생하도록 변경하고, '지금은 방송중이 아닙니다.' 음성 안내는 채널 진입 10초 후 1번만 나오도록 개선했습니다.
+sha256=b27267c7cc921f96a1ec5cf4168f67f9ce93ebd1293345401c28ed7dc373b333
+notes=비방송 중 안내 음성('지금은 방송중이 아닙니다.') 대기 시간을 기존 10초에서 6초로 단축하고, 유튜브 단일 스트림 연결 대기 시간과 도움말 안내 문구도 6초에 맞게 함께 수정했습니다.
