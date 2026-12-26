@@ -1,5 +1,5 @@
-version=3.06
-date=2026.12.25
+version=3.07
+date=2026.12.26
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=f4b7ba643bb21b31ba792f2b70c9740fea0ff2d0a451f86e0bd6c81c9c8e84ab
-notes=기존 실행 파일명 또는 업데이트 잔여 파일에 붙어 있던 .download 및 업데이트 표기를 원래 실행 파일명으로 자동 복원·정리하도록 개선했습니다.
+sha256=274839dca0ed190410be438e3eb881607f522e6a5725d8eb632af40a0a0a96d9
+notes=환경 설정 내 의견 보내기 버튼 및 F2 단축키로 개발자에게 수정사항과 의견을 이메일(s - 접두사)로 바로 전달하는 기능을 추가했습니다.
