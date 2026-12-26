@@ -1,5 +1,5 @@
-version=3.35
+version=3.37
 date=2026.12.26
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=9cc023cc57749f36ace988b9b92c7e1d3768565725e8db48d0bb131eab042ef4
-notes=환경 설정 내 의견 보내기 버튼 및 F2 단축키로 개발자에게 수정사항과 의견을 이메일(u - 접두사)로 바로 전달하는 기능을 추가했습니다.
+sha256=c0b564fc6cf534d4cf76195d9bc5766f376a2e6af6cf08044f8980ba1e63fd54
+notes=텍스트 문서 빈 줄 일괄 삭제에서 찾아보기 앞에 파일/폴더 선택 체크박스를 추가해 폴더도 선택할 수 있게 하고, 찾아보기 앞과 폴더 선택 화면 상단에 하위 폴더 포함 체크박스를 배치해 하위 폴더의 TXT 문서까지 모두 작업할 수 있도록 개선했습니다.
