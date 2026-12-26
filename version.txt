@@ -1,5 +1,5 @@
-version=3.38
+version=3.40
 date=2026.12.27
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=c2d14bd63f891fdae63e56a96792ec1f95511dc11089b59dc0fb058352b9ab48
-notes=주일 예배 오디오 생방송 아래에 카톨릭, 불교 오디오 생방송 메뉴(명동대성당·cpbcTV, 듣마신부, 주엽동성당, 김포성당, 수원교구, 백천성당, 조계사, 통도사TV, 송광사TV, 법상스님, 영랑사, 길상사, 해인사TV, 봉은사) 14개 채널을 추가했습니다.
+sha256=a9aeb83c4a95ceaec1efe1284e0edace9d63110d495e264f45a13aad2710c10e
+notes=도움말(F1)에 주일 예배·카톨릭·불교 오디오 생방송 안내를 추가하고, 방송이 나오지 않을 때 1분마다 '지금은 방송중이 아닙니다' 음성 안내와 함께 저음 알림음이 연속 재생되도록 개선했습니다.
