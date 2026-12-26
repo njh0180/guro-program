@@ -1,5 +1,5 @@
-version=3.34
-date=2026.12.26
+version=3.36
+date=2026.12.27
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=d1ef8d1e03a08f7a66b24c49400ed37ef5be3ae4fa9bccbfc853f1c6b5f3d99d
-notes=TV 생방송에 공개 채널 5개(KBS Story, KBS 드라마, 매일경제TV, 머니투데이, 토마토TV)를 추가하고, KBS 공개 API 및 유튜브 라이브 주소 실시간 변환과 KBS N 편성표 표시를 지원하도록 개선했습니다.
+sha256=72d083a13c14f4ee7917277fd7703c1cb8791248a1d94700ace35312080bfaa1
+notes=외국 무전 듣기 아래에 주일 예배 오디오 생방송 메뉴(15개 교회 유튜브 라이브 연결 및 예배 시간 표기)를 추가하고, 비방송 시간대 오프라인 안내와 생방송 주소 판별을 개선했습니다.
