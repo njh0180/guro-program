@@ -1,5 +1,5 @@
-version=3.40
+version=3.42
 date=2026.12.27
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=a9aeb83c4a95ceaec1efe1284e0edace9d63110d495e264f45a13aad2710c10e
-notes=도움말(F1)에 주일 예배·카톨릭·불교 오디오 생방송 안내를 추가하고, 방송이 나오지 않을 때 1분마다 '지금은 방송중이 아닙니다' 음성 안내와 함께 저음 알림음이 연속 재생되도록 개선했습니다.
+sha256=88201a9f1d672fd1cf473f9fa007d523f2cc5683df0afb5b439f5cec96d0f1f6
+notes=생방송이 아닐 때 일부 채널(YouTube 대기·오프라인 방송 및 연결 지연 스트림)에서 저음 알림음이 누락되던 문제를 수정하고, '지금은 방송중이 아닙니다.' 음성 안내가 채널 진입 후 10초 뒤에 나오도록(이후 1분 간격 반복) 개선했습니다.
