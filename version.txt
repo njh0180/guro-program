@@ -1,5 +1,5 @@
-version=3.42
+version=3.44
 date=2026.12.27
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=88201a9f1d672fd1cf473f9fa007d523f2cc5683df0afb5b439f5cec96d0f1f6
-notes=생방송이 아닐 때 일부 채널(YouTube 대기·오프라인 방송 및 연결 지연 스트림)에서 저음 알림음이 누락되던 문제를 수정하고, '지금은 방송중이 아닙니다.' 음성 안내가 채널 진입 후 10초 뒤에 나오도록(이후 1분 간격 반복) 개선했습니다.
+sha256=5ce2996fe924222c9e010078bd830506a75c9e6d9ef98ba597937aabdfa59009
+notes=생방송 중이 아닐 때 저음 알림음 대신 연주음악 플레이리스트(91곡)를 무작위 순번으로 재생하도록 변경하고, '지금은 방송중이 아닙니다.' 음성 안내는 채널 진입 10초 후 1번만 나오도록 개선했습니다.
