@@ -1,5 +1,5 @@
-version=3.36
+version=3.37
 date=2026.12.27
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=72d083a13c14f4ee7917277fd7703c1cb8791248a1d94700ace35312080bfaa1
-notes=외국 무전 듣기 아래에 주일 예배 오디오 생방송 메뉴(15개 교회 유튜브 라이브 연결 및 예배 시간 표기)를 추가하고, 비방송 시간대 오프라인 안내와 생방송 주소 판별을 개선했습니다.
+sha256=f27fa32a16c34628a6ba1a557d2757c82e55fc286abfe1ec3997e3ebf2738226
+notes=주일 예배 오디오 생방송 목록에 지구촌교회, 드림의교회, 동안교회, 서울광염교회, 새로운교회, 높은뜻교회, 기쁨이되는교회, 넘치는교회, 부산행복한교회, 인천영락교회, 수영로교회 등 11개 교회를 추가하고 온누리교회·남포교회 목록을 정비했습니다.
