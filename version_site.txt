@@ -1,5 +1,5 @@
-version=3.07
-date=2026.12.26
+version=3.09
+date=2026.12.30
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=274839dca0ed190410be438e3eb881607f522e6a5725d8eb632af40a0a0a96d9
-notes=환경 설정 내 의견 보내기 버튼 및 F2 단축키로 개발자에게 수정사항과 의견을 이메일(s - 접두사)로 바로 전달하는 기능을 추가했습니다.
+sha256=0dcb81178ef4b06492123c4dca6750f6fb565c4d17bad7cc83ab149adf96652d
+notes=시각장애인 관련 사이트의 실로암 포네 아래에 행복을 들려주는 도서관과 미디어접근센터(mac) 두 개 사이트를 추가했습니다.
