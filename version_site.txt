@@ -1,4 +1,4 @@
-version=3.09
+version=3.10
 date=2026.12.30
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
 sha256=0dcb81178ef4b06492123c4dca6750f6fb565c4d17bad7cc83ab149adf96652d
