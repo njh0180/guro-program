@@ -1,5 +1,5 @@
-version=3.40
+version=3.41
 date=2027.01.01
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=ab4fb27f13bf83da34aab4033834c86c5a025277cce04c4f9db5b5419a0daa78
-notes=메뉴 버튼 등에서 좌우 방향키로 한 글자씩 읽을 때 글자 뒤에 버튼 전체 이름이 반복해서 읽히던 문제를 수정했습니다.
+sha256=47a9c70ba0a7575d2af28b636da857f7a6fb8fff23de8cd0073a5a92ef97531a
+notes=메뉴 버튼 등에서 좌우 방향키로 한 글자씩 읽을 때 읽기 전용 편집창 방식으로 전환해 글자 뒤에 버튼 전체 이름이 반복 읽히던 문제를 근본적으로 수정하고 공백 문자도 정상 읽히도록 개선했습니다.
