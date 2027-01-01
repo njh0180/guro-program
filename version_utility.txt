@@ -1,5 +1,5 @@
-version=3.39
+version=3.40
 date=2027.01.01
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Utility.exe
-sha256=1e50019ffe31acae72d91a3a58dddaa14c6e4e6cf6e0a0b90badf666c47bdd72
-notes=도움말 창을 목록상자 대신 읽기 전용 편집창으로 변경해 줄 끝 목록 수 읽힘을 없애고, 짧게 끊어지던 도움말 문장을 자연스러운 한 줄 단위로 정리했습니다.
+sha256=ab4fb27f13bf83da34aab4033834c86c5a025277cce04c4f9db5b5419a0daa78
+notes=메뉴 버튼 등에서 좌우 방향키로 한 글자씩 읽을 때 글자 뒤에 버튼 전체 이름이 반복해서 읽히던 문제를 수정했습니다.
