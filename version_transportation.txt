@@ -1,5 +1,5 @@
-version=4.25
-date=2026.12.26
+version=4.27
+date=2027.01.01
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Transportation.exe
-sha256=5890211fedfe405aa5824c09d930511ed7565bb232f3fef50077ae70a2d9d8a1
-notes=환경 설정 내 의견 보내기 버튼 및 F2 단축키로 개발자에게 수정사항과 의견을 이메일(t - 접두사)로 바로 전달하는 기능을 추가했습니다.
+sha256=94c9269ff5c327f0c6a9d7d0eb622bfddb51d36529755ac124a5512a9f8ce0cc
+notes=도움말 창을 목록상자 대신 읽기 전용 편집창으로 변경해 줄 끝 목록 수 읽힘을 없애고, 짧게 끊어지던 도움말 문장을 자연스러운 한 줄 단위로 정리했습니다.
