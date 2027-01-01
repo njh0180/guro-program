@@ -1,5 +1,5 @@
-version=3.11
-date=2026.12.31
+version=3.13
+date=2027.01.01
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Site.exe
-sha256=56b5365ca56852df80aab5bbc6a1f97263b5c2be22d57db16294279b13e4491d
-notes=시각장애인 관련 사이트의 실로암 포네 아래에 행복을 들려주는 도서관과 미디어접근센터(mac) 두 개 사이트를 추가하고, 자동 업데이트 버전 불일치로 인한 무한 업데이트 반복 문제를 수정했습니다.
+sha256=a6d99e3fe0f69771644330481624e5de819923a9937c29e19a202beb2c918ce1
+notes=도움말 창을 목록상자 대신 읽기 전용 편집창으로 변경해 줄 끝 목록 수 읽힘을 없애고, 짧게 끊어지던 도움말 문장을 자연스러운 한 줄 단위로 정리했습니다.
