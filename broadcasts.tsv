@@ -87,6 +87,10 @@ TV 생방송	SPOTV 2 생방송	https://stream.sillib.org:443/Sports-5/myStream/p
 외국 무전 듣기	미국 캘리포니아 산마테오 소방 출동 무전	https://cast1.sql2.smrn.com/7401/	audio
 외국 무전 듣기	미국 플로리다 베이 카운티 경찰·소방 무전	http://feeds.baycountyscanner.org:8010/scanner.mp3	audio
 외국 무전 듣기	캐나다 캠룹스 소방·구조 무전	http://icecast0.scanbc.com/kamloops	audio
+외국 무전 듣기	미국 캘리포니아 샌디에이고 경찰 무전	http://www.scansandiego.net:7000/scanner1.ogg	audio
+외국 무전 듣기	미국 캘리포니아 사우스베이 소방·구조 무전	https://audio1.broadcastify.com/718613090.mp3	audio
+외국 무전 듣기	미국 플로리다 볼루시아 카운티 소방·구조 무전	https://trunkrelay.org/stream/volusia-county-fl.mp3	audio	https://trunkrelay.org/stream/florida-fire-ems.mp3
+외국 무전 듣기	일본 도쿄 하네다 공항 관제탑 무전	https://d.liveatc.net/rjtt_twr	audio	https://d.liveatc.net/ksfo_twr
 주일 예배 오디오 생방송	분당우리교회 (주일 오전 7시30분, 9시30분, 11시30분, 오후 1시30분, 3시30분 예배)	https://www.youtube.com/channel/UCBh3Qv-rKu6ZDxEcrio70Hw/live	youtube
 주일 예배 오디오 생방송	삼일교회 (주일 오전 9시30분, 11시30분, 오후 1시15분, 3시, 저녁 7시 예배)	https://www.youtube.com/channel/UCdUkQwI7Ozo5KnTGMPhzuhw/live	youtube
 주일 예배 오디오 생방송	온누리교회 (주일 오전 6시50분, 9시, 11시30분, 오후 1시50분, 4시, 저녁 7시 예배)	https://www.youtube.com/channel/UC-JbwIkZI1f3Bings3VO3Sg/live	youtube
@@ -119,6 +123,15 @@ TV 생방송	SPOTV 2 생방송	https://stream.sillib.org:443/Sports-5/myStream/p
 카톨릭, 불교 오디오 생방송	천주교 인천교구 김포성당 (주일 오전 6시, 9시, 11시 교중미사, 오후 4시, 7시)	https://www.youtube.com/channel/UCPyw0Kdn9BuP-YXaoOMuYxQ/live	youtube
 카톨릭, 불교 오디오 생방송	천주교 수원교구 정자동 주교좌성당 (주일 오전 6시, 10시, 10시30분 교중미사, 오후 7시 및 서품식·전례 생중계)	https://www.youtube.com/channel/UCWxrnM_yL9UJCexzyfhlU4Q/live	youtube
 카톨릭, 불교 오디오 생방송	천주교백천성당 (주일 오전 6시30분, 10시30분 교중미사, 오후 6시30분)	https://www.youtube.com/channel/UCltEYxjnWTNX88K2TUYlzhw/live	youtube
+카톨릭, 불교 오디오 생방송	가톨릭스튜디오 (찬양·성가 라이브 소통방송 및 신앙 생중계)	https://www.youtube.com/channel/UCrDo0uth1wDDqkQy3RyChiA/live	youtube
+카톨릭, 불교 오디오 생방송	남양성모성지 - 이상각 신부 (매일 묵주기도·미사 생방송)	https://www.youtube.com/channel/UCtTFREOPRVXkdLAE5lqhFHQ/live	youtube
+카톨릭, 불교 오디오 생방송	김신부의 Rainbow (가톨릭 사제 강론·신앙 토크 라이브)	https://www.youtube.com/channel/UCxhRnMlYQv4VDXReFCDr4Cg/live	youtube
+카톨릭, 불교 오디오 생방송	천주교 대전교구 (교구 주요 미사·서품식·행사 생중계)	https://www.youtube.com/channel/UCTazjw79hXYUoblS2roIt8Q/live	youtube
+카톨릭, 불교 오디오 생방송	성 베네딕도회 왜관수도원 (주일·대축일 미사 및 성무일도 생중계)	https://www.youtube.com/channel/UCJekkplFI8w22YRV4xQUqSg/live	youtube
+카톨릭, 불교 오디오 생방송	양주순교성지 (매일 오전 11시 미사 생중계)	https://www.youtube.com/channel/UC6bmuNqp0-8IjFpAYH3BGCQ/live	youtube
+카톨릭, 불교 오디오 생방송	가톨릭굿뉴스 명동대성당 (명동대성당 24시간 실시간 중계)	https://www.youtube.com/channel/UC0lTglWJB9LWTudoRN8MEGA/live	youtube
+카톨릭, 불교 오디오 생방송	가톨릭미디어문화 (온라인 매일미사·주일 강론 생방송)	https://www.youtube.com/channel/UCCDM8azh46hOtnSLYhQa06Q/live	youtube
+카톨릭, 불교 오디오 생방송	일원동 성당 (주일·대축일 미사 및 시간전례 생방송)	https://www.youtube.com/channel/UCVIqUFF6QHv46WTtQMQWa9A/live	youtube
 카톨릭, 불교 오디오 생방송	대한불교조계종 조계사 (새벽예불 오전 4시, 사시불공 오전 10시, 오후기도 2시, 저녁기도 6시, 목요 대승법회 7시)	https://www.youtube.com/channel/UCcCpjuISmjzdBltJdhjaVYg/live	youtube
 카톨릭, 불교 오디오 생방송	세계문화유산 통도사TV (화엄산림 법문 및 초하루·재일 법회 생중계)	https://www.youtube.com/channel/UC2UlLAemsoOdHgtnE95qLrw/live	youtube
 카톨릭, 불교 오디오 생방송	송광사TV (일요참선법회 일요일 오후 1시 및 아침·저녁 예불)	https://www.youtube.com/channel/UCvw2RCfSYO-pnEtgWjoqZuw/live	youtube
@@ -127,3 +140,10 @@ TV 생방송	SPOTV 2 생방송	https://stream.sillib.org:443/Sports-5/myStream/p
 카톨릭, 불교 오디오 생방송	길상사 - 맑고 향기롭게 (일요가족법회 일요일 오전 11시, 초하루 법회 오전 9시50분)	https://www.youtube.com/channel/UCNH3uANrJxm8yUSByOONL1Q/live	youtube
 카톨릭, 불교 오디오 생방송	해인사TV (비로자나광명법회 토요일 오후 8시, 철야정진 오후 9시 및 특별대법회)	https://www.youtube.com/channel/UCEqTBBPi8qwCH4p-k3iteNw/live	youtube
 카톨릭, 불교 오디오 생방송	봉은사 (일요법회 일요일 오전 11시, 초하루·재일 기도 및 명상 생중계)	https://www.youtube.com/channel/UCEnyMwkEQWr47BtNVmTRq8w/live	youtube
+카톨릭, 불교 오디오 생방송	한국불교 대표방송 BTN (불교 특집 생방송 및 대법회·기도 중계)	https://www.youtube.com/channel/UCOozqNhXDcb6gg6oaU7uImA/live	youtube
+카톨릭, 불교 오디오 생방송	BBS 불교방송 (실시간 법문 스트리밍 및 특별 생방송)	https://www.youtube.com/channel/UC3d8VqSnGnMofo35EM_fIVQ/live	youtube
+카톨릭, 불교 오디오 생방송	우학스님 유튜브불교대학 (매일 사시불공·저녁예불 실시간 생방송)	https://www.youtube.com/channel/UC8N0_kO0ja3J0pbJGqvyfDQ/live	youtube
+카톨릭, 불교 오디오 생방송	자현스님의 쏘댕기기 (선원·사찰 법회 특별법문 및 기도 생중계)	https://www.youtube.com/channel/UCKBRsCWLEK0nsedY7Z-_cTg/live	youtube
+카톨릭, 불교 오디오 생방송	비텐 조이 (보문사 철야기도 및 사찰 법회 라이브)	https://www.youtube.com/channel/UCeMPgo_YXIH58JVYlurURoQ/live	youtube
+카톨릭, 불교 오디오 생방송	오대산 월정사 (새벽예불 오전 4시30분, 사시불공, 저녁 금강경 기도 오후 6시30분)	https://www.youtube.com/channel/UCPPsL8ZwRk8e-H-5xMSO9eQ/live	youtube
+카톨릭, 불교 오디오 생방송	전등사 TV (초하루·관음재일 법회 및 사찰 행사 실시간 중계)	https://www.youtube.com/channel/UCXzmwy-Zt-8DaIfN29jPOVg/live	youtube
