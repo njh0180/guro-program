@@ -1,5 +1,5 @@
-version=3.54
+version=3.56
 date=2027.01.01
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=3e11737fa0b23cf414f9121a8c9ee421ea762033791c035d2cd1d82123ddd0a0
-notes=도움말 창의 중복 버전 표시를 정리하고, 메인 메뉴 버튼 순서를 'TV 생방송 → 라디오 생방송 → 실시간 음악듣기 → 외국 방송 → 외국 무전 듣기 → 기독교 예배 오디오 생방송 → 카톨릭, 불교 오디오 생방송' 순으로 수정했습니다.
+sha256=3570052793e4f51391dddc3d430e287e9d53cfd61d6e339587f0b1eab201fd2c
+notes=도움말 창을 목록상자 대신 읽기 전용 편집창으로 변경해 줄 끝 목록 수 읽힘을 없애고, 짧게 끊어지던 도움말 문장을 자연스러운 한 줄 단위로 정리했습니다.
