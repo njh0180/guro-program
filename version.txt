@@ -1,5 +1,5 @@
-version=3.57
+version=3.58
 date=2027.01.01
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=bef9160765b2d6db5e17a4bdcf8411c44570226bd69253d01a8d0c42032ce52b
-notes=메뉴 버튼 등에서 좌우 방향키로 한 글자씩 읽을 때 글자 뒤에 버튼 전체 이름이 반복해서 읽히던 문제를 수정했습니다.
+sha256=1d6ee5ada13f9d67a3adac251a173942e46ed5d358219a818eb320b0736942df
+notes=메뉴 버튼 등에서 좌우 방향키로 한 글자씩 읽을 때 읽기 전용 편집창 방식으로 전환해 글자 뒤에 버튼 전체 이름이 반복 읽히던 문제를 근본적으로 수정하고 공백 문자도 정상 읽히도록 개선했습니다.
