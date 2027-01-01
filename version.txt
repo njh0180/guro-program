@@ -1,5 +1,5 @@
-version=3.46
+version=3.47
 date=2027.01.01
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=264cab4533f62f31847199e6a8e77027bd04bda034bad82e8768cb78c94b3e4c
-notes=TV 생방송 목록에서 매일경제TV, 머니투데이, 토마토TV의 현재 방송 프로그램명이 표시되도록 편성표 연동 기능을 추가했습니다.
+sha256=b0f4115763aac93f09a70cb67117cc464091bbfe24ae7e15ec93393280c4e07d
+notes=주일 예배 및 카톨릭·불교 유튜브 실시간 종교 방송에서 유튜브 예정 방송 시간과 생방송 상태를 가져와 목록과 비방송 안내 음성에 표시하도록 기능을 추가하고, TV 생방송 3개 채널(매일경제TV, 머니투데이, 토마토TV) 편성표 연동도 반영했습니다.
