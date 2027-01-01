@@ -1,5 +1,5 @@
-version=3.52
+version=3.54
 date=2027.01.01
 download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/9ro%20Broadcasting.exe
-sha256=c14319425949c9e986935e48a110af2e6fd29a051dd074758f7e9f5a0a6e7228
-notes=주일 예배 오디오 생방송을 '기독교 예배 오디오 생방송'으로 변경하고, '실시간 음악듣기'를 라디오 생방송 아래로, '외국 방송'과 '외국 무전 듣기' 버튼을 기독교 예배 오디오 생방송 위쪽으로 순서를 재배치했습니다.
+sha256=3e11737fa0b23cf414f9121a8c9ee421ea762033791c035d2cd1d82123ddd0a0
+notes=도움말 창의 중복 버전 표시를 정리하고, 메인 메뉴 버튼 순서를 'TV 생방송 → 라디오 생방송 → 실시간 음악듣기 → 외국 방송 → 외국 무전 듣기 → 기독교 예배 오디오 생방송 → 카톨릭, 불교 오디오 생방송' 순으로 수정했습니다.
