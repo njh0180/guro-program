@@ -1,4 +1,4 @@
-version=2.19
-download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/agy%20v2.1.exe
-sha256=f5772689aea959e08b755e0b96b9e00e8939da0c250c6a9aafc77ad4608d0849
-notes=답변창 읽어주는 SunHi 음성 등에 하이톤(고음 명료도) 보정 EQ를 기본 적용(+3)해 뿌옇고 먹먹한 소리를 또렷하게 개선하고, 환경설정(Alt+E, Alt+I)에서 0(원본)~+5(매우 밝게) 단계로 조절·테스트할 수 있도록 추가했습니다.
+version=2.20
+download_url=https://raw.githubusercontent.com/njh0180/guro-program/main/agy.exe
+sha256=a7a573ce3624dc2bada2e071bf472dc50c78ecf6da03b3713d28a0ab5fabe0d9
+notes=실행 파일 이름을 agy.exe로 통일했습니다. 답변창 읽어주는 SunHi 음성 등에 하이톤(고음 명료도) 보정 EQ를 기본 적용(+3)해 뿌옇고 먹먹한 소리를 또렷하게 개선하고, 환경설정(Alt+E, Alt+I)에서 0(원본)~+5(매우 밝게) 단계로 조절·테스트할 수 있도록 추가했습니다.
